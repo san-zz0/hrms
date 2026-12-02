@@ -1,0 +1,24 @@
+{
+    "folder-customization.folders": [
+        {
+            "path": "HRMS.API\\ResponseDtos\\",
+            "color": "foldercustomization.AnsiColor82"
+        },
+        {
+            "path": "HRMS.API\\RequestDtos\\",
+            "color": "foldercustomization.AnsiColor9"
+        },
+        {
+            "path": "HRMS.API\\Repositories\\",
+            "color": "foldercustomization.AnsiColor11"
+        },
+        {
+            "path": "HRMS.API\\Controllers\\",
+            "color": "foldercustomization.AnsiColor214"
+        },
+        {
+            "path": "HRMS.API\\Interfaces\\",
+            "color": "foldercustomization.AnsiColor14"
+        }
+    ]
+}
